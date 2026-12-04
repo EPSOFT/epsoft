@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://epsoft.ir/about" target="_blank">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F17,50:161E2E,100:0B0F17&height=115&text=EHSAN%20PAYDAR&fontSize=34&fontColor=F8FAFC&fontAlignY=42&desc=AI%20%26%20ROBOTICS%20ENGINEER%20%C2%B7%20FOUNDER%20OF%20EPSOFT%20%C2%B7%20FINTECH&descSize=13&descAlignY=72" width="100%" alt="Ehsan Paydar — EPSOFT" />
-</a>
+<h1>E H S A N &nbsp; P A Y D A R</h1>
 
-<br /><br />
+<a href="https://epsoft.ir/about" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=18&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=720&height=42&lines=AI+%26+Robotics+Engineer+%C2%B7+Founder+of+EPSOFT;FinTech+Researcher+%C2%B7+Creator+of+FLF-LSTM;Full-Stack+Developer+%26+AI+Instructor" alt="Ehsan Paydar — EPSOFT" />
+</a>
 
 <p>
   <a href="https://epsoft.ir/about" target="_blank"><img src="https://img.shields.io/badge/Projects_%26_Portfolio-D4AF37?style=flat-square&logo=sparkles&logoColor=111827" alt="Projects & Portfolio" /></a>
