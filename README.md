@@ -1,39 +1,201 @@
-<h1 align="center">Ahoy 👋, I'm Ehsan Paydar </h1>
-<h3 align="center">A passionate engineering master's student artificial intelligence originally from Iran </h3>
 
-- 🌱 I’m currently learning about other kind model AI
+<!-- ================= HEADER ================= -->
 
-- 👨‍💻 All of my projects are available at [info@epsoft.ir](info@epsoft.ir)
+<div align="center">
 
-- 📝 I regularly write articles on [epsoft98@gmail.com](epsoft98@gmail.com)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0e7490,100:22d3ee&height=240&section=header&text=EHSAN%20PAYDAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=E%20P%20S%20O%20F%20T&descSize=20&descAlignY=58"/>
 
-- 📫 How to reach me **epsoft98@gmail.com**
+<a href="https://epsoft.ir">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Software+Development;Technology+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/epsoft" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="EPSOFT" height="30" width="40" /></a>
-</p>
+<br>
+
+**Exploring intelligence. Building technology. Sharing knowledge.**
+
+<br>
+
+<a href="https://epsoft.ir">
+<img src="https://img.shields.io/badge/WEBSITE-020617?style=for-the-badge&logo=googlechrome&logoColor=22D3EE"/>
+</a>
+<a href="https://instagram.com/epsoft">
+<img src="https://img.shields.io/badge/INSTAGRAM-020617?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
+</a>
+<a href="mailto:epsoft98@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+</div>
+
+<!-- ================= ABOUT ME ================= -->
+
+## ⚡ 01 — About Me
+
+I'm **Ehsan Paydar**, an artificial intelligence and software enthusiast from Iran with an academic background in AI engineering.
+
+Passionate about exploring emerging technologies, developing innovative solutions, and sharing knowledge with the developer community.
+
+- 🧠 Artificial Intelligence & Machine Learning
+- 💻 Software Development & Technology
+- 🔬 Exploring emerging AI models
+- 🌐 Interested in Cloud Computing & Data Technologies
+- 🚀 Continuous Learning & Innovation
+- 🇮🇷 Based in the Iranian developer community
+
+> Build with curiosity. Learn without limits.
+
+<!-- ================= TECHNOLOGIES ================= -->
+
+## 🛠️ 02 — Languages & Technologies
+
+<div align="center">
+
+### Programming & Data
+
+<img src="https://skillicons.dev/icons?i=python,postgres&theme=dark"/>
+
+<br>
+
+<img src="https://img.shields.io/badge/D3.js-020617?style=for-the-badge&logo=d3dotjs&logoColor=F9A03C"/>
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,docker&theme=dark"/>
+
+### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=ai&theme=dark"/>
+
+</div>
+
+<!-- ================= CONTACT ================= -->
+
+## 🌐 03 — Let's Connect
+
+<div align="center">
+
+| Platform | Address |
+| :--- | :--- |
+| 🌍 Official Website | [epsoft.ir](https://epsoft.ir) |
+| 📸 Instagram | [@epsoft](https://instagram.com/epsoft) |
+| 📧 Personal Email | [epsoft98@gmail.com](mailto:epsoft98@gmail.com) |
+| 💼 Business Email | [info@epsoft.ir](mailto:info@epsoft.ir) |
+
+</div>
+
+<!-- ================= SUPPORT ================= -->
+
+## ❤️ 04 — Support My Work
+
+<div align="center">
+
+If you find my projects, resources, or contributions valuable, consider supporting my work.
+
+Your support helps me continue exploring new technologies, developing projects, and sharing knowledge with the community.
+
+</div>
+
+### ☕ Buy Me a Coffee — Iran
+
+<div align="center" dir="rtl">
+
+**حمایت ریالی ویژه کاربران ایرانی 🇮🇷**
+
+اگر پروژه‌ها، آموزش‌ها و فعالیت‌های من برای شما مفید بوده، می‌توانید با خرید یک قهوه از ادامه مسیر توسعه و تولید محتوای رایگان حمایت کنید.
+
+<br>
+
+<a href="https://www.coffeebede.com/epsoft">
+<img src="https://img.shields.io/badge/☕%20BUY%20ME%20A%20COFFEE-FFDD00?style=for-the-badge&logoColor=black"/>
+</a>
+
+<br><br>
+
+<a href="https://www.coffeebede.com/epsoft">
+<b>☕ خرید قهوه و حمایت از EPSOFT</b>
+</a>
+
+</div>
 
 ---
 
-## ❤️ Support the Project
+### 🌍 International Support — Cryptocurrency
 
-If you find this collection valuable and appreciate the effort involved in obtaining and sharing these insights, please consider supporting the project. Your contribution helps keep this resource updated and allows for further exploration.
+<div align="center">
 
-You can show your support via:
+<img src="https://img.shields.io/badge/BITCOIN-020617?style=for-the-badge&logo=bitcoin&logoColor=F7931A"/>
+<img src="https://img.shields.io/badge/ETHEREUM-020617?style=for-the-badge&logo=ethereum&logoColor=627EEA"/>
+<img src="https://img.shields.io/badge/SOLANA-020617?style=for-the-badge&logo=solana&logoColor=9945FF"/>
 
-- **PayPal:** `*`
-- **Cryptocurrency:**  
-  - **BTC:** `bc1qqkuuzh673a0cu4vg65pt3rq39xk0g59c2yjat3`  
-  - **SOL:** `5QazXkSy4a6767Q5LpnjTWMnfuC6smqY5ZZCv68ruxcF`  
-  - **ETH:** `0x350E7088Ac77EED508330E56a9858b675F02a7D8`
-- **Patreon:** *
+</div>
 
-🙏 Thank you for your support!
+<details>
+<summary><b>🟠 Bitcoin — BTC</b></summary>
 
+<br>
+
+Network: Bitcoin
+
+```text
+bc1qqkuuzh673a0cu4vg65pt3rq39xk0g59c2yjat3
+```
+
+</details>
+
+<details>
+<summary><b>🟣 Solana — SOL</b></summary>
+
+<br>
+
+Network: Solana
+
+```text
+5QazXkSy4a6767Q5LpnjTWMnfuC6smqY5ZZCv68ruxcF
+```
+
+</details>
+
+<details>
+<summary><b>🔵 Ethereum — ETH</b></summary>
+
+<br>
+
+Network: Ethereum
+
+```text
+0x350E7088Ac77EED508330E56a9858b675F02a7D8
+```
+
+</details>
+
+<br>
+
+<div align="center">
+
+**Every contribution matters. Thank you for your support! ❤️**
+
+</div>
+
+<!-- ================= FOOTER ================= -->
 
 ---
 
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-020617?style=flat-square&logo=github&logoColor=22D3EE"/>
+
+<img src="https://img.shields.io/badge/POWERED%20BY-COFFEE-020617?style=flat-square&logo=buymeacoffee&logoColor=FFDD00"/>
+
+<br><br>
+
+**E P S O F T**
+
+*Code. Create. Innovate.*
+
+<sub>Designed with curiosity, passion and a little bit of coffee.</sub>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0e7490,100:22d3ee&height=120&section=footer"/>
+
+</div>
