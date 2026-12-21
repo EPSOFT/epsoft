@@ -1,40 +1,40 @@
 <div align="center">
 
-<a href="https://epsoft.ir/about" target="_blank">
+<a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer">
   <img src="./assets/hero-banner.svg" alt="Ehsan Paydar — AI &amp; Robotics Engineer · Founder of EPSOFT" width="100%" />
 </a>
 
 <br />
 
 <p>
-  <a href="https://epsoft.ir/about" target="_blank"><img src="https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge&logo=sparkles&logoColor=0B101B" alt="Portfolio" height="28" /></a>
-  <a href="https://ai.epsoft.ir" target="_blank"><img src="https://img.shields.io/badge/EPSOFT_AI-0F172A?style=for-the-badge&logo=openai&logoColor=22D3EE" alt="EPSOFT AI" height="28" /></a>
-  <a href="https://scholar.google.com/citations?user=PTXAm8IAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-0F172A?style=for-the-badge&logo=googlescholar&logoColor=4285F4" alt="Google Scholar" height="28" /></a>
-  <a href="https://www.linkedin.com/in/ehsanpaydar/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" height="28" /></a>
-  <a href="https://instagram.com/epsoft" target="_blank"><img src="https://img.shields.io/badge/@epsoft-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" height="28" /></a>
-  <a href="mailto:info@epsoft.ir"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" height="28" /></a>
+  <a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge&logo=safari&logoColor=0B101B" alt="Portfolio" height="28" /></a>
+  <a href="https://ai.epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/EPSOFT_AI-0F172A?style=for-the-badge&logo=openai&logoColor=22D3EE" alt="EPSOFT AI" height="28" /></a>
+  <a href="https://scholar.google.com/citations?user=PTXAm8IAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Google_Scholar-0F172A?style=for-the-badge&logo=googlescholar&logoColor=4285F4" alt="Google Scholar" height="28" /></a>
+  <a href="https://www.linkedin.com/in/ehsanpaydar/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" height="28" /></a>
+  <a href="https://instagram.com/epsoft" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/@epsoft-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" height="28" /></a>
+  <a href="mailto:info@epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" height="28" /></a>
 </p>
 
 </div>
 
 ---
 
-### ✦ Featured Projects &amp; Research
+### Featured Projects &amp; Research
 
 <div align="center">
-  <a href="https://doi.org/10.5281/zenodo.25020438" target="_blank"><img src="./assets/card-flf-lstm.svg" width="49%" alt="FLF-LSTM Market Forecasting" /></a>
-  <a href="https://ai.epsoft.ir" target="_blank"><img src="./assets/card-epsoft-ai.svg" width="49%" alt="EPSOFT AI Assistant" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25020438" target="_blank" rel="noopener noreferrer"><img src="./assets/card-flf-lstm.svg" width="49%" alt="FLF-LSTM Market Forecasting" /></a>
+  <a href="https://ai.epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="./assets/card-epsoft-ai.svg" width="49%" alt="EPSOFT AI Assistant" /></a>
   <br />
-  <a href="https://chats.epsoft.ir" target="_blank"><img src="./assets/card-epsoft-chats.svg" width="49%" alt="EPSOFT Chats" /></a>
-  <a href="https://uploads.epsoft.ir" target="_blank"><img src="./assets/card-epsoft-uploads.svg" width="49%" alt="EPSOFT Uploads" /></a>
+  <a href="https://chats.epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="./assets/card-epsoft-chats.svg" width="49%" alt="EPSOFT Chats" /></a>
+  <a href="https://uploads.epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="./assets/card-epsoft-uploads.svg" width="49%" alt="EPSOFT Uploads" /></a>
   <br />
-  <a href="https://github.com/EPSOFT/Simple-Neural-Network-for-Recognizing-Farsi-Handwritten-Digits" target="_blank"><img src="./assets/card-persian-digits.svg" width="49%" alt="Farsi Handwritten Digits Neural Network" /></a>
-  <a href="https://epsoft.ir/about" target="_blank"><img src="./assets/card-portfolio.svg" width="49%" alt="All Projects &amp; Portfolio" /></a>
+  <a href="https://github.com/EPSOFT/Simple-Neural-Network-for-Recognizing-Farsi-Handwritten-Digits" target="_blank" rel="noopener noreferrer"><img src="./assets/card-persian-digits.svg" width="49%" alt="Farsi Handwritten Digits Neural Network" /></a>
+  <a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer"><img src="./assets/card-portfolio.svg" width="49%" alt="All Projects &amp; Portfolio" /></a>
 </div>
 
 ---
 
-### ✦ Focus &amp; Expertise
+### Focus &amp; Expertise
 
 <table>
   <tr>
@@ -61,34 +61,32 @@
 
 ---
 
-### ✦ Tech Stack
+### Tech Stack
 
 <div align="center">
-  <a href="https://epsoft.ir/about" target="_blank">
-    <img src="https://skillicons.dev/icons?i=py,pytorch,php,js,postgres,mysql,sqlite,d3,aws,docker,android,apple&perline=12&theme=dark" alt="Tech Stack" />
-  </a>
+  <a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=py,pytorch,php,js,postgres,mysql,sqlite,d3,aws,docker&perline=10&theme=dark" height="48" alt="Tech Stack" /></a>&nbsp;<a href="https://epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="./assets/epsoft-skill-icon.png" height="48" alt="EPSOFT" /></a>&nbsp;<a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=apple&perline=1&theme=dark" height="48" alt="Apple" /></a>
 </div>
 
 ---
 
-### ✦ GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
-  <a href="https://github.com/EPSOFT">
+  <a href="https://github.com/EPSOFT" target="_blank" rel="noopener noreferrer">
     <img src="https://github-readme-stats.vercel.app/api?username=EPSOFT&show_icons=true&hide_rank=true&bg_color=0B101B&title_color=D4AF37&icon_color=22D3EE&text_color=E2E8F0&border_color=1E293B&border_radius=12" height="156" alt="EPSOFT GitHub Stats" />
   </a>
-  <a href="https://github.com/EPSOFT?tab=repositories">
+  <a href="https://github.com/EPSOFT?tab=repositories" target="_blank" rel="noopener noreferrer">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EPSOFT&layout=compact&langs_count=6&bg_color=0B101B&title_color=D4AF37&text_color=E2E8F0&border_color=1E293B&border_radius=12" height="156" alt="Top Languages" />
   </a>
 </div>
 
 ---
 
-### ✦ Support My Work
+### Support My Work
 
 <p align="center">
-  <a href="https://www.coffeebede.com/epsoft" target="_blank">
-    <img src="https://img.shields.io/badge/☕_Support_via_Coffeebede_(برای_کاربران_ایرانی)-D4AF37?style=for-the-badge&logo=buymeacoffee&logoColor=0B101B" height="32" alt="Coffeebede" />
+  <a href="https://www.coffeebede.com/epsoft" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/coffeebede-btn.png" height="44" alt="حمایت از طریق کافی‌بده (برای کاربران ایرانی)" />
   </a>
 </p>
 
@@ -108,9 +106,9 @@
 
 <div align="center">
   <sub>
-    🌐 <a href="https://epsoft.ir/about">epsoft.ir/about</a> &nbsp;·&nbsp;
-    ✨ <a href="https://ai.epsoft.ir">ai.epsoft.ir</a> &nbsp;·&nbsp;
-    💼 <a href="mailto:info@epsoft.ir">info@epsoft.ir</a> &nbsp;·&nbsp;
-    📫 <a href="mailto:epsoft98@gmail.com">epsoft98@gmail.com</a>
+    <a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer">epsoft.ir/about</a> &nbsp;·&nbsp;
+    <a href="https://ai.epsoft.ir" target="_blank" rel="noopener noreferrer">ai.epsoft.ir</a> &nbsp;·&nbsp;
+    <a href="mailto:info@epsoft.ir" target="_blank" rel="noopener noreferrer">info@epsoft.ir</a> &nbsp;·&nbsp;
+    <a href="mailto:epsoft98@gmail.com" target="_blank" rel="noopener noreferrer">epsoft98@gmail.com</a>
   </sub>
 </div>
