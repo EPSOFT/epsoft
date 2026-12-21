@@ -1,81 +1,116 @@
+<div align="center">
+
+<a href="https://epsoft.ir/about" target="_blank">
+  <img src="./assets/hero-banner.svg" alt="Ehsan Paydar — AI &amp; Robotics Engineer · Founder of EPSOFT" width="100%" />
+</a>
+
+<br />
+
+<p>
+  <a href="https://epsoft.ir/about" target="_blank"><img src="https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge&logo=sparkles&logoColor=0B101B" alt="Portfolio" height="28" /></a>
+  <a href="https://ai.epsoft.ir" target="_blank"><img src="https://img.shields.io/badge/EPSOFT_AI-0F172A?style=for-the-badge&logo=openai&logoColor=22D3EE" alt="EPSOFT AI" height="28" /></a>
+  <a href="https://scholar.google.com/citations?user=PTXAm8IAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-0F172A?style=for-the-badge&logo=googlescholar&logoColor=4285F4" alt="Google Scholar" height="28" /></a>
+  <a href="https://www.linkedin.com/in/ehsanpaydar/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" height="28" /></a>
+  <a href="https://instagram.com/epsoft" target="_blank"><img src="https://img.shields.io/badge/@epsoft-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" height="28" /></a>
+  <a href="mailto:info@epsoft.ir"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email" height="28" /></a>
+</p>
+
+</div>
+
+---
+
+### ✦ Featured Projects &amp; Research
+
+<div align="center">
+  <a href="https://doi.org/10.5281/zenodo.25020438" target="_blank"><img src="./assets/card-flf-lstm.svg" width="49%" alt="FLF-LSTM Market Forecasting" /></a>
+  <a href="https://ai.epsoft.ir" target="_blank"><img src="./assets/card-epsoft-ai.svg" width="49%" alt="EPSOFT AI Assistant" /></a>
+  <br />
+  <a href="https://chats.epsoft.ir" target="_blank"><img src="./assets/card-epsoft-chats.svg" width="49%" alt="EPSOFT Chats" /></a>
+  <a href="https://uploads.epsoft.ir" target="_blank"><img src="./assets/card-epsoft-uploads.svg" width="49%" alt="EPSOFT Uploads" /></a>
+  <br />
+  <a href="https://github.com/EPSOFT/Simple-Neural-Network-for-Recognizing-Farsi-Handwritten-Digits" target="_blank"><img src="./assets/card-persian-digits.svg" width="49%" alt="Farsi Handwritten Digits Neural Network" /></a>
+  <a href="https://epsoft.ir/about" target="_blank"><img src="./assets/card-portfolio.svg" width="49%" alt="All Projects &amp; Portfolio" /></a>
+</div>
+
+---
+
+### ✦ Focus &amp; Expertise
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 AI, Robotics &amp; Quantitative Markets</h4>
+      <ul>
+        <li><strong>M.Sc. in AI &amp; Robotics</strong> — Shahrood University of Technology</li>
+        <li><strong>FLF-LSTM</strong> — Deep learning combining price action with economic calendars for EUR/USD forecasting</li>
+        <li><strong>FinTech Intelligence</strong> — ML &amp; DL systems across Forex, Crypto &amp; Equities</li>
+        <li><strong>Educator</strong> — Teaching Python, Machine Learning &amp; Deep Learning</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ Systems &amp; Product Engineering</h4>
+      <ul>
+        <li><strong>Founder of EPSOFT</strong> — Shipping web, mobile &amp; cloud software since 2008</li>
+        <li><strong>Full-Stack Platforms</strong> — Real-time PWAs, AI tools, custom CMS &amp; e-commerce</li>
+        <li><strong>Cross-Platform</strong> — Android, iOS, desktop apps &amp; containerized backends</li>
+        <li><strong>Volunteer Computing</strong> — Former contributor to NASA's <strong>SETI@home (BOINC)</strong></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### ✦ Tech Stack
+
+<div align="center">
+  <a href="https://epsoft.ir/about" target="_blank">
+    <img src="https://skillicons.dev/icons?i=py,pytorch,php,js,postgres,mysql,sqlite,d3,aws,docker,android,apple&perline=12&theme=dark" alt="Tech Stack" />
+  </a>
+</div>
+
+---
+
+### ✦ GitHub Analytics
+
+<div align="center">
+  <a href="https://github.com/EPSOFT">
+    <img src="https://github-readme-stats.vercel.app/api?username=EPSOFT&show_icons=true&hide_rank=true&bg_color=0B101B&title_color=D4AF37&icon_color=22D3EE&text_color=E2E8F0&border_color=1E293B&border_radius=12" height="156" alt="EPSOFT GitHub Stats" />
+  </a>
+  <a href="https://github.com/EPSOFT?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EPSOFT&layout=compact&langs_count=6&bg_color=0B101B&title_color=D4AF37&text_color=E2E8F0&border_color=1E293B&border_radius=12" height="156" alt="Top Languages" />
+  </a>
+</div>
+
+---
+
+### ✦ Support My Work
+
 <p align="center">
-  <a href="https://epsoft.ir/about">
-    <picture><source media="(max-width: 760px)" srcset="./assets/epsoft-mobile.webp"><img width="100%" src="./assets/epsoft.webp" alt="Ehsan Paydar | AI &amp; Robotics Engineer, founder of EPSOFT"></picture>
+  <a href="https://www.coffeebede.com/epsoft" target="_blank">
+    <img src="https://img.shields.io/badge/☕_Support_via_Coffeebede_(برای_کاربران_ایرانی)-D4AF37?style=for-the-badge&logo=buymeacoffee&logoColor=0B101B" height="32" alt="Coffeebede" />
   </a>
 </p>
 
-<p align="center">
-  <a href="https://epsoft.ir/about"><b>Portfolio</b></a> &nbsp;
-  <a href="https://scholar.google.com/citations?user=PTXAm8IAAAAJ&amp;hl=en">Research</a> &nbsp;
-  <a href="https://www.linkedin.com/in/ehsanpaydar/">LinkedIn</a> &nbsp;
-  <a href="mailto:info@epsoft.ir">Email</a>
-</p>
-
-I’ve been writing software since 2008. I build web and mobile apps at [EPSOFT](https://epsoft.ir/) and teach Python and machine learning.
-
-For my master’s thesis, I developed **FLF-LSTM** to test whether economic news can improve forecasts of the next day’s EUR/USD closing price.
-
-### Selected work
-
-<p align="center">
-  <a href="https://doi.org/10.5281/zenodo.25020438"><picture><source media="(max-width: 760px)" srcset="./assets/paper-mobile.webp"><img width="49%" src="./assets/paper.webp" alt="FLF-LSTM | Forecasting the next EUR/USD close with price data and economic news. Read the paper."></picture></a>
-  <a href="https://github.com/EPSOFT/Simple-Neural-Network-for-Recognizing-Farsi-Handwritten-Digits"><picture><source media="(max-width: 760px)" srcset="./assets/digits-mobile.webp"><img width="49%" src="./assets/digits.webp" alt="Persian digits | A neural network for handwritten digit recognition. View the notebook."></picture></a>
-  <br>
-  <a href="https://uploads.epsoft.ir/"><picture><source media="(max-width: 760px)" srcset="./assets/uploads-mobile.webp"><img width="49%" src="./assets/uploads.webp" alt="EPSOFT Uploads | Share files with passwords and expiry dates."></picture></a>
-  <a href="https://chats.epsoft.ir/"><picture><source media="(max-width: 760px)" srcset="./assets/chats-mobile.webp"><img width="49%" src="./assets/chats.webp" alt="EPSOFT Chats | Direct messages, groups and channels."></picture></a>
-</p>
-
-### Tools I use
-
-<picture><source media="(max-width: 760px)" srcset="./assets/stack-mobile.webp"><img width="100%" src="./assets/stack.webp" alt="Python, PyTorch, PHP, PostgreSQL, SQLite, D3.js, AWS, Docker, Android and iOS"></picture>
-
 <details>
-<summary><b>Education and experience</b></summary>
+<summary><b>Crypto Donations (BTC · SOL · ETH)</b></summary>
+<br />
 
-- **Education** · M.Sc. in AI and Robotics, Shahrood University of Technology
-- **Engineering** · Full-stack development, e-commerce, custom CMS, real-time web apps, cloud services and desktop software
-- **Research** · Machine learning for currency, equity and cryptocurrency markets
-- **Teaching** · Python, machine learning and deep learning
-- **Volunteer computing** · SETI@home through BOINC
-
-[More about my work](https://epsoft.ir/about)
-
-</details>
-
-<details>
-<summary><b>GitHub activity</b></summary>
-
-<p align="center">
-  <a href="https://github.com/EPSOFT"><img src="https://github-readme-stats.vercel.app/api?username=EPSOFT&show_icons=true&hide_rank=true&hide=contribs&disable_animations=true&bg_color=03151E&title_color=19CDE2&icon_color=19CDE2&text_color=EFF5F7&border_color=285263&border_radius=10" width="316" alt="EPSOFT GitHub activity"></a>
-  <a href="https://github.com/EPSOFT?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EPSOFT&layout=compact&langs_count=6&disable_animations=true&bg_color=03151E&title_color=19CDE2&text_color=EFF5F7&border_color=285263&border_radius=10" width="300" alt="Languages in my public repositories"></a>
-</p>
-
-[Browse all repositories](https://github.com/EPSOFT?tab=repositories)
-
-</details>
-
-<details>
-<summary><b>Support my work</b></summary>
-
-[Support via Coffeebede](https://www.coffeebede.com/epsoft)
-
-**Bitcoin (BTC)**  
-`bc1qqkuuzh673a0cu4vg65pt3rq39xk0g59c2yjat3`
-
-**Solana (SOL)**  
-`5QazXkSy4a6767Q5LpnjTWMnfuC6smqY5ZZCv68ruxcF`
-
-**Ethereum (ETH)**  
-`0x350E7088Ac77EED508330E56a9858b675F02a7D8`
+| Network | Address |
+| :--- | :--- |
+| ![BTC](https://img.shields.io/badge/Bitcoin-0F172A?style=flat-square&logo=bitcoin&logoColor=F7931A) | `bc1qqkuuzh673a0cu4vg65pt3rq39xk0g59c2yjat3` |
+| ![SOL](https://img.shields.io/badge/Solana-0F172A?style=flat-square&logo=solana&logoColor=9945FF) | `5QazXkSy4a6767Q5LpnjTWMnfuC6smqY5ZZCv68ruxcF` |
+| ![ETH](https://img.shields.io/badge/Ethereum-0F172A?style=flat-square&logo=ethereum&logoColor=A3A3A3) | `0x350E7088Ac77EED508330E56a9858b675F02a7D8` |
 
 </details>
 
 ---
 
-<p align="center">
+<div align="center">
   <sub>
-    <a href="https://epsoft.ir/">epsoft.ir</a> &nbsp;
-    <a href="https://instagram.com/epsoft">Instagram</a> &nbsp;
-    <a href="mailto:epsoft98@gmail.com">epsoft98@gmail.com</a>
+    🌐 <a href="https://epsoft.ir/about">epsoft.ir/about</a> &nbsp;·&nbsp;
+    ✨ <a href="https://ai.epsoft.ir">ai.epsoft.ir</a> &nbsp;·&nbsp;
+    💼 <a href="mailto:info@epsoft.ir">info@epsoft.ir</a> &nbsp;·&nbsp;
+    📫 <a href="mailto:epsoft98@gmail.com">epsoft98@gmail.com</a>
   </sub>
-</p>
+</div>
