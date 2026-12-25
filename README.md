@@ -28,7 +28,7 @@
   <a href="https://chats.epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="./assets/card-epsoft-chats.svg" width="49%" alt="EPSOFT Chats" /></a>
   <a href="https://uploads.epsoft.ir" target="_blank" rel="noopener noreferrer"><img src="./assets/card-epsoft-uploads.svg" width="49%" alt="EPSOFT Uploads" /></a>
   <br />
-  <a href="https://github.com/EPSOFT/Simple-Neural-Network-for-Recognizing-Farsi-Handwritten-Digits" target="_blank" rel="noopener noreferrer"><img src="./assets/card-persian-digits.svg" width="49%" alt="Farsi Handwritten Digits Neural Network" /></a>
+  <a href="https://github.com/EPSOFT/Simple-Neural-Network-for-Recognizing-Farsi-Handwritten-Digits" target="_blank" rel="noopener noreferrer"><img src="./assets/card-persian-digits.svg" width="49%" alt="Parsi Handwritten Digits Neural Network" /></a>
   <a href="https://epsoft.ir/about" target="_blank" rel="noopener noreferrer"><img src="./assets/card-portfolio.svg" width="49%" alt="All Projects &amp; Portfolio" /></a>
 </div>
 
